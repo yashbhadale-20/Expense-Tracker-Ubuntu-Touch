@@ -38,5 +38,31 @@ Use Clickable to build the application for an Ubuntu Touch device.
 ```bash
 clickable
 ```
+## Project Structure
+
+```text
+ExpenseTracker/
+│
+├── backend/
+│   ├── app.py
+│   ├── database.py
+│   ├── expense_tracker.db
+│   └── requirements.txt
+│
+├── qml/
+│   ├── Main.qml
+│   ├── LoginPage.qml
+│   ├── DashboardPage.qml
+│   ├── AddExpensePage.qml
+│   ├── HistoryPage.qml
+│   ├── ReportsPage.qml
+│   └── components/
+│
+├── clickable.yaml
+├── manifest.json
+├── ExpenseTracker.desktop
+├── ExpenseTracker.apparmor
+├── README.md
+└── run.py
 
 *Note: For a fully integrated Ubuntu Touch package, the Flask backend should be bundled or started via the app's startup scripts.*
